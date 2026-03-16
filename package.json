@@ -1,11 +1,11 @@
 {
-  "name": "compress-image-mcp",
+  "name": "@iflow-mcp/fanghaoming-compress-image-mcp",
   "version": "1.0.5",
   "description": "MCP server for compressing images with Tinify",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "compress-image-mcp": "./dist/index.js"
+    "iflow-mcp_fanghaoming-compress-image-mcp": "./dist/index.js"
   },
   "scripts": {
     "build": "node -e \"require('esbuild').buildSync({ entryPoints: ['index.js'], bundle: true, platform: 'node', format: 'esm', outfile: 'dist/index.js', packages: 'external' })\"",
